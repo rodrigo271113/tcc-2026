@@ -29,5 +29,5 @@ Projetos de Software Livre e de Código Aberto (FLOSS, do inglês Free/Libre and
 ## 📂 Resources
 
 * [📄 Project Proposal (PDF)](pdfs/proposal.pdf)
-* [📘 Final Monograph (PDF)](pdfs/final_monograph_1.pdf)
+* [📘 Final Monograph (PDF)](pdfs/entrega_final.pdf)
 * [💻 Source Code](https://github.com/rodrigo271113/tcc-dev)
